@@ -6,12 +6,29 @@
 //
 
 import SwiftUI
+import SwiftData
 
 @main
-struct BucketListApp: App {
-    var body: some Scene {
-        WindowGroup {
-            ContentView()
+struct BucketListApp: App{
+    var body: some Scene{
+        WindowGroup{
+            BucketListView()
+                .modelContainer(for: Goal.self)
         }
     }
+    
+    //  Will allow us to find where our sumulator data is saved:
+    init(){
+        print(URL.applicationSupportDirectory.path(percentEncoded: false))
+    }
 }
+
+
+
+
+
+
+
+
+
+

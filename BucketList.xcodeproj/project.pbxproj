@@ -7,16 +7,21 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		A757CF882F94822B0061C57C /* Goal.swift in Sources */ = {isa = PBXBuildFile; fileRef = A757CF872F94822B0061C57C /* Goal.swift */; };
+		A757CF8A2F95D9D30061C57C /* DetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A757CF892F95D9D30061C57C /* DetailView.swift */; };
 		A7A8B5392F93410A00FC922B /* BucketListApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7A8B5382F93410A00FC922B /* BucketListApp.swift */; };
-		A7A8B53B2F93410A00FC922B /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7A8B53A2F93410A00FC922B /* ContentView.swift */; };
+		A7A8B53B2F93410A00FC922B /* BucketListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7A8B53A2F93410A00FC922B /* BucketListView.swift */; };
 		A7A8B53D2F93410D00FC922B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A7A8B53C2F93410D00FC922B /* Assets.xcassets */; };
 		A7A8B5402F93410D00FC922B /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A7A8B53F2F93410D00FC922B /* Preview Assets.xcassets */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		A757CF862F9481620061C57C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		A757CF872F94822B0061C57C /* Goal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Goal.swift; sourceTree = "<group>"; };
+		A757CF892F95D9D30061C57C /* DetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetailView.swift; sourceTree = "<group>"; };
 		A7A8B5352F93410A00FC922B /* BucketList.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BucketList.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		A7A8B5382F93410A00FC922B /* BucketListApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BucketListApp.swift; sourceTree = "<group>"; };
-		A7A8B53A2F93410A00FC922B /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A7A8B53A2F93410A00FC922B /* BucketListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BucketListView.swift; sourceTree = "<group>"; };
 		A7A8B53C2F93410D00FC922B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		A7A8B53F2F93410D00FC922B /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -51,9 +56,12 @@
 		A7A8B5372F93410A00FC922B /* BucketList */ = {
 			isa = PBXGroup;
 			children = (
-				A7A8B5382F93410A00FC922B /* BucketListApp.swift */,
-				A7A8B53A2F93410A00FC922B /* ContentView.swift */,
+				A757CF862F9481620061C57C /* Info.plist */,
 				A7A8B53C2F93410D00FC922B /* Assets.xcassets */,
+				A7A8B5382F93410A00FC922B /* BucketListApp.swift */,
+				A7A8B53A2F93410A00FC922B /* BucketListView.swift */,
+				A757CF892F95D9D30061C57C /* DetailView.swift */,
+				A757CF872F94822B0061C57C /* Goal.swift */,
 				A7A8B53E2F93410D00FC922B /* Preview Content */,
 			);
 			path = BucketList;
@@ -137,7 +145,9 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				A7A8B53B2F93410A00FC922B /* ContentView.swift in Sources */,
+				A7A8B53B2F93410A00FC922B /* BucketListView.swift in Sources */,
+				A757CF8A2F95D9D30061C57C /* DetailView.swift in Sources */,
+				A757CF882F94822B0061C57C /* Goal.swift in Sources */,
 				A7A8B5392F93410A00FC922B /* BucketListApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -275,9 +285,9 @@
 				DEVELOPMENT_TEAM = QRX7D8367M;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = BucketList/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -304,9 +314,9 @@
 				DEVELOPMENT_TEAM = QRX7D8367M;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = BucketList/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
